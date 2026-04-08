@@ -1,0 +1,6 @@
+"""pytest がプロジェクトルートの .py を import できるようにする。"""
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))

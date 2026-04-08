@@ -1,0 +1,33 @@
+# gmail-maintener block list
+#
+# 各ドメインに対して以下を行う:
+#   - 既存メールを完全削除 (purge_and_block.py --execute)
+#   - 今後のメールをゴミ箱直行にするフィルタを作成
+#
+# Gmail の検索クエリ `from:@<domain>` で前方一致するため、
+# サブドメインも含めたいなら「lapras.com」のようにベースドメインを書く。
+
+block_domains:
+  # 転職サイト
+  - green-japan.com
+  - paiza.jp
+  - findy-code.io
+  - linkedin.com
+  - vorkers.com
+  - eh-career.com
+  - careerconnection.jp
+  - overflow.co.jp
+  - findy.co.jp
+  - forkwell.com
+  - levtech.jp
+  - offers.jp
+
+  # ニュース・SaaSレビュー・イベント
+  - diamond.co.jp
+  - techplay.jp
+  - itreview.jp
+
+  # その他
+  - quora.com
+  - feeder.co
+  - lapras.com
